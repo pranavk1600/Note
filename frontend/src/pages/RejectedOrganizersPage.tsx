@@ -1,0 +1,1 @@
+export { RejectedOrganizersPage } from './AdminDashboardPage';
